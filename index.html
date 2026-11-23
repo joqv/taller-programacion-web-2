@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divino Descanso</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="font-[Google_Sans_Flex] flex flex-col min-h-screen">
+    
+    <header class="bg-[#003368] flex justify-center sticky top-0 z-50">
+
+        <div class="flex justify-between items-center max-w-7xl w-full gap-3 px-6 py-1">
+
+            <div>
+                <img src="img/logodc.jpeg" width="65">
+            </div>
+
+            <nav class="text-white">
+                <ul class="flex gap-3 text-sm font-semibold">
+                    <li><a href="" class="">Inicio</a></li>
+                    <li><a href="">Nosotros</a></li>
+                    <li><a href="">Cuartos</a></li>
+                    <li><a href="">Apartamentos</a></li>
+                    <li><a href="">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button class="bg-[#fedf3e] px-4 py-2 font-bold rounded-xl flex gap-2 items-center">
+
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="18px" width="18px" fill="#003368">
+                    <path d="M9.18,10.83Q8,9.65 8,8T9.18,5.18T12,4t2.83,1.18T16,8t-1.17,2.82T12,12T9.18,10.83ZM4,20V17.2q0-0.85 0.44-1.56q0.44-0.71 1.16-1.09q1.55-0.78 3.15-1.16T12,13t3.25,0.39t3.15,1.16q0.72,0.38 1.16,1.09T20,17.2V20H4Zm2-2H18V17.2q0-0.27-0.14-0.5q-0.14-0.22-0.36-0.35q-1.35-0.68-2.72-1.01T12,15T9.23,15.34T6.5,16.35Q6.28,16.48 6.14,16.7Q6,16.93 6,17.2V18Zm7.41-8.59Q14,8.82 14,8T13.41,6.59T12,6T10.59,6.59Q10,7.18 10,8t0.59,1.41T12,10t1.41-0.59ZM12,8Zm0,10Z"/>
+                </svg>
+
+                <span>Reservar</span>
+
+            </button>
+        </div>
+
+    </header>
+
+    <main class="flex-1 flex flex-col gap-5 items-center">
+
+        <section class="swiper flex w-full h-[480px] select-none shadow-sm">
+
+            <div class="swiper-wrapper">
+                <article class="swiper-slide">
+                    <img src="img/fondo1.jpg" alt="" class="w-full h-full object-cover object-center">
+                </article>
+
+                <article class="swiper-slide">
+                    <img src="img/fondo2.jpg" alt="" class="w-full h-full object-cover object-center">
+                </article>
+
+                <article class="swiper-slide">
+                    <img src="img/fondo3.jpg" alt="" class="w-full h-full object-cover object-center">
+                </article>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev text-gray-100 h-8 w-8"></div>
+            <div class="swiper-button-next text-gray-100 h-8 w-8"></div>
+
+        </section>
+
+        <div class="max-w-7xl w-full px-6">
+            Contenido
+        </div>
+    </main>
+
+    <footer class="bg-[#003368] flex justify-center">
+
+        <div class="flex max-w-7xl w-full justify-between px-6">
+            <span class="text-white">Pie de página</span>
+        </div>
+        
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script src="js/banner.js"></script>
+    
+</body>
+
+</html>
