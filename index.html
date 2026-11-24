@@ -6,13 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Divino Descanso</title>
 
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
-
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=block" rel="stylesheet">
 
 </head>
 
@@ -49,9 +48,9 @@
 
     </header>
 
-    <main class="flex-1 flex flex-col gap-5 items-center">
+    <main class="flex-1 flex flex-col gap-10 items-center pb-20">
 
-        <section class="swiper flex w-full h-[480px] select-none shadow-sm">
+        <section class="swiper swiper-banner w-full h-[480px] select-none shadow-sm">
 
             <div class="swiper-wrapper">
                 <article class="swiper-slide">
@@ -66,29 +65,47 @@
                     <img src="img/fondo3.jpg" alt="" class="w-full h-full object-cover object-center">
                 </article>
             </div>
-            <div class="swiper-pagination"></div>
-            <div class="swiper-button-prev text-gray-100 h-8 w-8"></div>
-            <div class="swiper-button-next text-gray-100 h-8 w-8"></div>
+            <div class="swiper-pagination banner-pagination"></div>
+            <div class="swiper-button-prev banner-button-prev"></div>
+            <div class="swiper-button-next banner-button-next"></div>
 
         </section>
 
-        <div class="max-w-7xl w-full px-6">
-            Contenido
-        </div>
+        <section class="flex flex-col max-w-7xl w-full px-6 gap-7">
+
+            <div class="flex flex-col text-center gap-2">
+                <h1 class="font-bold text-[#003368] text-3xl">Nuestros alojamientos</h1>
+                <p class="text-gray-700">Encuentra el espacio perfecto para tu estadía, ya sea por trabajo, estudio o descanso.</p>
+            </div>
+
+            <div class="relative w-full px-18 pb-10">
+
+                <div class="swiper swiper-productos w-full">
+                    <div class="swiper-wrapper" id="contenedor-productos"></div>
+                </div>
+                
+                <div class="swiper-pagination productos-pagination"></div>
+                <div class="swiper-button-prev productos-button-prev"></div>
+                <div class="swiper-button-next productos-button-next"></div>
+            </div>
+        </section>
+
     </main>
 
     <footer class="bg-[#003368] flex justify-center">
-
         <div class="flex max-w-7xl w-full justify-between px-6">
             <span class="text-white">Pie de página</span>
         </div>
-        
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
-    <script src="js/banner.js"></script>
-    
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
+    <script src="js/datos-productos.js"></script>
+    <script src="js/productos-renderizado.js"></script>
+    <script src="js/detalle-producto.js"></script>
+    <script src="js/banner-swiper.js"></script>
+    <script src="js/productos-swiper.js"></script>
+</body>
 </html>
